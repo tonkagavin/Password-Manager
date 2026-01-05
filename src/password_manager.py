@@ -59,7 +59,7 @@ class PasswordManager:
 class GUI:
     window = Tk() 
     window.title("PassLock")
-    logo = PhotoImage(file= "C:/Users/gavin/OneDrive/Code/Password Manager/Media/spartanlogo.png")
+    logo = PhotoImage(file= "/Media/spartanlogo.png")
     labels = []
     loginEntry = Entry(window, width= 20, show= "*")
 
@@ -142,5 +142,6 @@ if PasswordManager.cursor.fetchall():
 
 else:
     gui.firstTimeScreen()
+
 
 gui.mainloop()
